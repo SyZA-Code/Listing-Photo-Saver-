@@ -51,15 +51,7 @@ The ZIP lands in your Downloads folder.
 | **Prefetch** | If you've already granted access, fetching starts when the popup opens rather than when you click. |
 | **Package** | A small, dependency-free ZIP writer stores the files uncompressed (JPEGs don't shrink further) and hands the archive to Chrome's downloads API. |
 
-### Performance
 
-| | Before | After |
-|---|---|---|
-| CRC-32 checksum, 12 × 350 KB images | 103 ms | **10 ms** (lookup table, measured) |
-| Click to save, first use* | ~550 ms | **~300 ms** |
-| Click to save, prefetched* | ~550 ms | **~20–30 ms** |
-
-<sub>*Estimated for a 12-photo listing at ~150 ms per image request. Real timings depend on your connection.</sub>
 
 ## Permissions
 
