@@ -6,7 +6,7 @@
 
 <p align="center">
   Save every photo from an eBay listing as one ZIP file, in one click.<br>
-  No account, no server, no tracking. Everything happens in your browser.
+  No account, no server, no tracking.
 </p>
 
 <p align="center">
