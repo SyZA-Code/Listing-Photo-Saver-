@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery Grab</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <section id="result" class="result loading" aria-live="polite">
+      <span class="spinner" aria-hidden="true"></span>
+      <div>
+        <p id="status">Checking this page…</p>
+        <p id="hint" class="hint"></p>
+      </div>
+    </section>
+
+    <label id="name-field" class="name-field" hidden>
+      <span class="name-label">File name</span>
+      <span class="name-input">
+        <input id="zip-name" type="text" spellcheck="false" autocomplete="off">
+        <span class="name-ext">.zip</span>
+      </span>
+    </label>
+
+    <button id="download" type="button" disabled>Download images</button>
+    <p id="detail" class="detail"></p>
+    <p class="privacy">Images are packaged on your device. Nothing is uploaded.</p>
+    <script src="popup.js"></script>
+  </body>
+</html>

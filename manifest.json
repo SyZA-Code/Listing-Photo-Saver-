@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Gallery Grab",
+  "short_name": "Gallery Grab",
+  "version": "1.1.0",
+  "description": "Save every photo from the eBay listing you are viewing as one ZIP file.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_title": "Gallery Grab \u2013 save listing photos",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "optional_permissions": [
+    "downloads"
+  ],
+  "optional_host_permissions": [
+    "https://i.ebayimg.com/*"
+  ]
+}
